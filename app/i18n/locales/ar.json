@@ -1,0 +1,14 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "about": "من نحن",
+    "contact": "اتصل بنا"
+  },
+  "footer": {
+    "built_with": "مبني بـ Nuxt UI"
+  },
+  "locale": {
+    "switch": "تغيير اللغة",
+    "current": "العربية"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "footer": {
+    "built_with": "Built with Nuxt UI"
+  },
+  "locale": {
+    "switch": "Switch language",
+    "current": "English"
+  }
+}
